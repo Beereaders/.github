@@ -1,22 +1,29 @@
-## 📚 Welcome to the BeeReaders! 🌎 👋
+## BeeReaders Organization Profile
 
-🙋‍♀️ At BeeReaders, we are dedicated to enhancing reading comprehension and empowering learners in the USA and Latin America. Our goal is to bridge the educational resource gap by providing innovative solutions that improve reading skills for students of all ages and backgrounds.
+## What it does
 
-Within this repository, you'll find our pioneering projects and collaborative initiatives aimed at revolutionizing the way reading is taught and learned. From advanced algorithms to interactive platforms, we strive to foster a love for reading and boost comprehension abilities across diverse communities.
+This is the special `.github` repository for the **BeeReaders** GitHub organization. It holds the organization-level profile README (`profile/README.md`) that GitHub renders on the public BeeReaders org landing page. It is not an application — it contains no source code, build files, or deployable services. Its audience is anyone visiting the BeeReaders organization on GitHub (developers, educators, and collaborators), giving them an overview of who BeeReaders is and where to learn more.
 
-Key Features of BeeReaders:
-- 🌈 Personalized Learning: Leveraging adaptive technologies, we create tailored reading experiences that address each learner's unique needs, ensuring maximum engagement and progress.
-- 👩‍💻 Interactive Assessments: Our platform offers dynamic assessments and real-time feedback, empowering educators and learners to track progress, identify strengths, and target areas for improvement.
-- 🍿 Gamified Learning: We believe in making learning enjoyable! Our gamified approach to reading comprehension motivates students and encourages active participation through interactive challenges and rewards.
-- 🧙  Data-Driven Insights: By harnessing the power of data analytics, we provide educators with valuable insights into student performance, enabling evidence-based decision-making and targeted interventions.
+BeeReaders itself is an EdTech initiative focused on enhancing reading comprehension and empowering learners in the USA and Latin America, with personalized/adaptive learning, interactive assessments with real-time feedback, gamified learning, and data-driven insights for educators.
 
-Join us on this transformative journey as we unlock the full potential of reading comprehension education. We invite developers, educators, and enthusiasts to explore our open-source repositories, contribute to ongoing projects, and collaborate with us to create a brighter future for learners in the USA and Latin America.
+## Tech stack & runtime
 
-Let's make reading a gateway to knowledge and endless possibilities! 📖✨
+None. This repository contains only Markdown. The content is rendered by GitHub's organization profile feature directly from `profile/README.md`; there is nothing to build, run, or deploy.
 
-For more information:
-- Visit our website [beeereaders.com](https://www.beereaders.com/)
-- Follow us on YouTube: [@BeeReaders](https://www.youtube.com/@Beereaders)
-- Connect with us on LinkedIn: [Linkedin URL](https://www.linkedin.com/company/64738032)
+## How it fits in the system
 
-#Education #EdTech #ReadingComprehension #Collaboration
+This repo is purely presentational metadata for the GitHub organization. The actual BeeReaders platform lives in the organization's other repositories; this one only provides the public-facing introduction shown on the BeeReaders GitHub organization page.
+
+## Project structure
+
+- `profile/README.md` — the Markdown shown on the organization's public GitHub profile page. It introduces BeeReaders, lists key features (personalized learning, interactive assessments, gamified learning, data-driven insights), and links to the website, YouTube, and LinkedIn.
+
+## Editing
+
+To update the org profile, edit `profile/README.md` and commit to the `main` branch. GitHub automatically picks up changes and renders them on the organization profile.
+
+## Links
+
+- Website: https://www.beereaders.com/
+- YouTube: https://www.youtube.com/@Beereaders
+- LinkedIn: https://www.linkedin.com/company/64738032
